@@ -29,7 +29,7 @@ create table public.shifts (
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
   constraint shifts_end_after_start check (end_time > start_time),
-  constraint shifts_employee_date_unique unique (employee_id, shift_date)
+  constraint shifts_employee_store_date_unique unique (employee_id, shift_date, store_id)
 );
 
 create index shifts_store_date_idx on public.shifts (store_id, shift_date);

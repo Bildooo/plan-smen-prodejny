@@ -183,7 +183,7 @@ Deno.serve(async (req: Request) => {
       }
       if (date < today) return reply({ error: "Only an administrator can edit older shifts." }, 403);
       const result = assigned
-        ? await adminDb.from("shifts").upsert({ employee_id: session.employee_id, shift_date: date, store_id: storeId, start_time: startTime, end_time: endTime }, { onConflict: "employee_id,shift_date" })
+        ? await adminDb.from("shifts").upsert({ employee_id: session.employee_id, shift_date: date, store_id: storeId, start_time: startTime, end_time: endTime }, { onConflict: "employee_id,shift_date,store_id" })
         : await adminDb.from("shifts").delete().eq("employee_id", session.employee_id).eq("shift_date", date).eq("store_id", storeId);
       if (result.error) throw result.error;
       return reply({ ok: true });
