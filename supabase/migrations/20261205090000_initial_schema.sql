@@ -106,4 +106,5 @@ insert into public.employees (display_name, color) values
   ('Julie', '#c7ae70'),
   ('Nino', '#7db6ab'),
   ('Kanika', '#d68e86'),
-  ('Sarp', '#9aaed1');
+  ('Sarp', '#9aaed1'),
+  ('Robert', '#bfdbfe');
