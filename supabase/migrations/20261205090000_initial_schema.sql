@@ -94,8 +94,7 @@ insert into public.stores (name, color, sort_order) values
 
 insert into public.employees (display_name, color) values
   ('Nadia', '#60A5FA'),
-  ('Tatiana', '#f3a989'),
-  ('Tania', '#4ADE80'),
+  ('Tatiana', '#4ADE80'),
   ('Dion', '#FB923C'),
   ('Mary', '#c4b8e9'),
   ('Maheen', '#e4c96f'),
